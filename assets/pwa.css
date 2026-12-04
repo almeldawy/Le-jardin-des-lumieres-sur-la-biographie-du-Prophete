@@ -1,0 +1,17 @@
+/* Web app : bouton d'installation, état hors ligne, fenêtre d'aide */
+.pwa-state{margin:14px auto 0;text-align:center;font-family:var(--f-ui);font-size:.86rem;color:var(--muted);min-height:1.3em}
+.pwa-state.ok{color:var(--accent)}
+.cta .pwa-install{flex-basis:100%;display:flex;justify-content:center}
+.pwa-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:10px 18px;border-radius:6px;border:1px solid var(--accent);background:transparent;color:var(--accent);font:600 .95rem var(--f-ui);cursor:pointer}
+.pwa-btn:hover{background:var(--accent-soft)}
+.pwa-menu{display:flex;width:calc(100% - 32px);margin:10px 16px 0;min-height:44px}
+.pwa-hidden{display:none!important}
+.pwa-modal{position:fixed;inset:0;z-index:80;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,.45);padding:max(16px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) max(16px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left))}
+.pwa-box{background:var(--page);color:var(--ink);border:1px solid var(--rule);border-radius:10px;max-width:420px;width:100%;padding:22px 22px 18px;font-family:var(--f-ui);font-size:.98rem;line-height:1.5;box-shadow:0 10px 40px rgba(0,0,0,.25)}
+.pwa-box h2{margin:0 0 12px;font:600 1.1rem var(--f-ui);color:var(--accent)}
+.pwa-box ol{margin:0 0 16px;padding-left:1.3em}
+.pwa-box li{margin:8px 0}
+.pwa-box .ic{display:inline-flex;vertical-align:middle;color:var(--accent)}
+.pwa-box .ok{display:flex;justify-content:flex-end}
+.pwa-box .ok button{min-height:44px;min-width:96px;border-radius:6px;border:1px solid var(--accent);background:var(--accent);color:var(--page);font:600 .95rem var(--f-ui);cursor:pointer}
+@media (display-mode: standalone){main{padding-bottom:calc(64px + env(safe-area-inset-bottom,0px))}}
