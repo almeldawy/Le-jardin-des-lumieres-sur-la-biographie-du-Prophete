@@ -1,0 +1,11 @@
+{
+  "name": "jardinlumieres-apk",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Application Android de « Rawdat al-Anwâr – Le jardin des lumières », construite à partir du site",
+  "dependencies": {
+    "@capacitor/android": "7.6.11",
+    "@capacitor/cli": "7.6.11",
+    "@capacitor/core": "7.6.11"
+  }
+}

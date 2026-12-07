@@ -1,0 +1,9 @@
+{
+  "appId": "fr.almeldawy.jardinlumieres",
+  "appName": "Le jardin des lumières",
+  "webDir": "www",
+  "android": {
+    "adjustMarginsForEdgeToEdge": "force",
+    "backgroundColor": "#f7f3ea"
+  }
+}
