@@ -1,6 +1,6 @@
 /* Service worker « Le jardin des lumières » — lecture hors connexion */
 'use strict';
-const CACHE = 'rawda-8ae806b08011';
+const CACHE = 'rawda-ee920a2a3e48';
 const FILES = [
  "./",
  "./01-presentation-de-l-auteur-et-de-l-ouvrage.html",

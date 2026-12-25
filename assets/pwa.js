@@ -1,7 +1,7 @@
 /* Web app « Le jardin des lumières » : service worker, état hors ligne, installation */
 (function () {
   'use strict';
-  var CACHE = 'rawda-8ae806b08011', TOTAL = 76;
+  var CACHE = 'rawda-ee920a2a3e48', TOTAL = 76;
   var LS = 'rawda:pwa-installed';
   var deferred = null, installedNow = false;
 
